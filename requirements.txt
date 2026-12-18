@@ -1,0 +1,9 @@
+# Core pipeline
+numpy>=1.26
+pandas>=2.2
+scipy>=1.12
+matplotlib>=3.8
+
+# Optional interactive web app
+streamlit>=1.36
+plotly>=5.22

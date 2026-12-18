@@ -1,0 +1,26 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Reproducible raw & intermediate artifacts
+data/raw/*.csv
+data/processed/*.db
+data/processed/*.csv
+
+# Keep portfolio outputs visible on GitHub
+!reports/figures/*.png
+!reports/executive_summary.md
+!reports/dashboard.html
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
