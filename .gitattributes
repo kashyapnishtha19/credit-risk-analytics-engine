@@ -1,0 +1,4 @@
+# Tell GitHub Linguist to exclude auto-generated HTML reports (with base64-embedded PNGs)
+# so the repository language bar accurately reflects Python and SQL.
+reports/dashboard.html linguist-generated=true
+reports/executive_summary.md linguist-generated=true
